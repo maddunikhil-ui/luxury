@@ -1,0 +1,6 @@
+{
+  "name": "Full-Stack eCommerce Suite",
+  "description": "A production-ready full-stack eCommerce application with a professional storefront, secure Express REST API, auth flow, simulated payments, AI recommendations, and admin analytics dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
